@@ -1,0 +1,18 @@
+name: ollama_wlan_finder
+description: A Flutter app that scans the local WLAN for reachable Ollama servers.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+
+flutter:
+  uses-material-design: true
+dev_dependencies:
+  flutter_lints: ^6.0.0
